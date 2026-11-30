@@ -1,8 +1,8 @@
 {
-  "version": "20261122-150439",
-  "published_at": "2026-11-22T07:22:41Z",
-  "release_notes": "Customer search marks previous prices after a failed local publication and checks the latest result before copying a quote. Supplier ID validation is enforced.",
-  "download_url": "https://github.com/lostwing2012-ux/quote-manager-updates/releases/download/v20261122-150439/Quote-Manager-Portable-20261122-150439.zip",
-  "sha256": "1acca649ead042cc0e4ae693573d72b320add7ca45726630f6d0743ecbf151ae",
-  "size": 69341189
+  "version": "20261130-214226",
+  "published_at": "2026-11-30T13:47:44Z",
+  "release_notes": "Windows portable update checks and downloads now use the Windows HTTPS client, including when an obsolete certificate path is configured.",
+  "download_url": "https://github.com/lostwing2012-ux/quote-manager-updates/releases/download/v20261130-214226/Quote-Manager-Portable-20261130-214226.zip",
+  "sha256": "e540ebb3533097619f3a555a7fca2c13ac65ff94da583fdd733ee3b07031431d",
+  "size": 69346996
 }
