@@ -1,8 +1,8 @@
 {
-  "version": "20261201-221942",
-  "published_at": "2026-12-01T14:29:51Z",
-  "release_notes": "Generate both quote sync endpoints from a website address and retain existing connections when upgrading.",
-  "download_url": "https://github.com/lostwing2012-ux/quote-manager-updates/releases/download/v20261201-221942/Quote-Manager-Portable-20261201-221942.zip",
-  "sha256": "10d94e3a3021129c80a45400d4886cc3fbdec42bb7073e1035e888eba32dfaaf",
-  "size": 68579492
+  "version": "20261201-232144",
+  "published_at": "2026-12-01T15:29:33Z",
+  "release_notes": "Align counterparty quote terminology in connection settings and quote guidance.",
+  "download_url": "https://github.com/lostwing2012-ux/quote-manager-updates/releases/download/v20261201-232144/Quote-Manager-Portable-20261201-232144.zip",
+  "sha256": "0953f217028f3893476f324c5c662b75d7b7ebfe7c8d2086691f8c9e69afe930",
+  "size": 68579494
 }
