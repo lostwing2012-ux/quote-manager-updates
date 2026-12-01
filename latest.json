@@ -1,8 +1,8 @@
 {
-  "version": "20261130-214226",
-  "published_at": "2026-11-30T13:47:44Z",
-  "release_notes": "Windows portable update checks and downloads now use the Windows HTTPS client, including when an obsolete certificate path is configured.",
-  "download_url": "https://github.com/lostwing2012-ux/quote-manager-updates/releases/download/v20261130-214226/Quote-Manager-Portable-20261130-214226.zip",
-  "sha256": "e540ebb3533097619f3a555a7fca2c13ac65ff94da583fdd733ee3b07031431d",
-  "size": 69346996
+  "version": "20261201-212400",
+  "published_at": "2026-12-01T13:38:53Z",
+  "release_notes": "Support dedicated quote credentials and editable sync endpoints.",
+  "download_url": "https://github.com/lostwing2012-ux/quote-manager-updates/releases/download/v20261201-212400/Quote-Manager-Portable-20261201-212400.zip",
+  "sha256": "f4c136a4c844c80a02007e23213b51b7808ac5b89df703da218b59873fb7fb2c",
+  "size": 68578203
 }
