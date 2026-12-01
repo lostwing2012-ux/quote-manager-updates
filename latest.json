@@ -1,8 +1,8 @@
 {
-  "version": "20261201-212400",
-  "published_at": "2026-12-01T13:38:53Z",
-  "release_notes": "Support dedicated quote credentials and editable sync endpoints.",
-  "download_url": "https://github.com/lostwing2012-ux/quote-manager-updates/releases/download/v20261201-212400/Quote-Manager-Portable-20261201-212400.zip",
-  "sha256": "f4c136a4c844c80a02007e23213b51b7808ac5b89df703da218b59873fb7fb2c",
-  "size": 68578203
+  "version": "20261201-221942",
+  "published_at": "2026-12-01T14:29:51Z",
+  "release_notes": "Generate both quote sync endpoints from a website address and retain existing connections when upgrading.",
+  "download_url": "https://github.com/lostwing2012-ux/quote-manager-updates/releases/download/v20261201-221942/Quote-Manager-Portable-20261201-221942.zip",
+  "sha256": "10d94e3a3021129c80a45400d4886cc3fbdec42bb7073e1035e888eba32dfaaf",
+  "size": 68579492
 }
