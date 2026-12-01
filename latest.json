@@ -1,8 +1,8 @@
 {
-  "version": "20261201-232144",
-  "published_at": "2026-12-01T15:29:33Z",
-  "release_notes": "Align counterparty quote terminology in connection settings and quote guidance.",
-  "download_url": "https://github.com/lostwing2012-ux/quote-manager-updates/releases/download/v20261201-232144/Quote-Manager-Portable-20261201-232144.zip",
-  "sha256": "0953f217028f3893476f324c5c662b75d7b7ebfe7c8d2086691f8c9e69afe930",
-  "size": 68579494
+  "version": "20261201-234106",
+  "published_at": "2026-12-01T15:53:29Z",
+  "release_notes": "Fix connection testing and saving on Windows, and show service errors with their HTTP status.",
+  "download_url": "https://github.com/lostwing2012-ux/quote-manager-updates/releases/download/v20261201-234106/Quote-Manager-Portable-20261201-234106.zip",
+  "sha256": "0d309e2a3748e7081600d4840254402134ee0a5201d5898a630735cb752257bb",
+  "size": 68579245
 }
