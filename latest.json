@@ -1,8 +1,8 @@
 {
-  "version": "20261211-195505",
-  "published_at": "2026-12-11T12:09:43Z",
-  "release_notes": "Independently parse the full supplier text, compare both results and learn from human corrections and added quotes.",
-  "download_url": "https://github.com/lostwing2012-ux/quote-manager-updates/releases/download/v20261211-195505/Quote-Manager-Portable-20261211-195505.zip",
-  "sha256": "d08e06321e8700f853df914f19dbe42c0944f0634de1e053671a56748fa5f669",
-  "size": 68605202
+  "version": "20261211-232350",
+  "published_at": "2026-12-11T15:30:31Z",
+  "release_notes": "Preserve bulk-order exclusions and denomination steps in market tables, restore missing quote entry, and clarify partial AI checks.",
+  "download_url": "https://github.com/lostwing2012-ux/quote-manager-updates/releases/download/v20261211-232350/Quote-Manager-Portable-20261211-232350.zip",
+  "sha256": "bed502adef10b4cb715f7625e00677dd4c700137bee757c7103a0e286c98f0cb",
+  "size": 68608571
 }
