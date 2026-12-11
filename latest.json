@@ -1,8 +1,8 @@
 {
-  "version": "20261201-234106",
-  "published_at": "2026-12-01T15:53:29Z",
-  "release_notes": "Fix connection testing and saving on Windows, and show service errors with their HTTP status.",
-  "download_url": "https://github.com/lostwing2012-ux/quote-manager-updates/releases/download/v20261201-234106/Quote-Manager-Portable-20261201-234106.zip",
-  "sha256": "0d309e2a3748e7081600d4840254402134ee0a5201d5898a630735cb752257bb",
-  "size": 68579245
+  "version": "20261211-183659",
+  "published_at": "2026-12-11T10:49:58Z",
+  "release_notes": "Review parsed quotes with AI, compare findings with saved results, and reuse choices confirmed by your team.",
+  "download_url": "https://github.com/lostwing2012-ux/quote-manager-updates/releases/download/v20261211-183659/Quote-Manager-Portable-20261211-183659.zip",
+  "sha256": "49c9ea0e21fb36289e3fbd36e02dc218a650166fc732527e2e40f09c59f30896",
+  "size": 68592332
 }
