@@ -1,8 +1,8 @@
 {
-  "version": "20261227-220938",
-  "published_at": "2026-12-27T14:20:01Z",
-  "release_notes": "Handle supplier pauses by brand and market. Keep single-card prices available for manual review when only bulk orders are paused.",
-  "download_url": "https://github.com/lostwing2012-ux/quote-manager-updates/releases/download/v20261227-220938/Quote-Manager-Portable-20261227-220938.zip",
-  "sha256": "dd8fd65bcec8f95de3467ba9f48d9265b7643c4ae9ee6b4a939b78e3ade56d79",
-  "size": 68641357
+  "version": "20261228-020646",
+  "published_at": "2026-12-27T18:18:48Z",
+  "release_notes": "Review full price lists, individual changes and linked notices separately. Require confirmation before replacing a supplier price list and protect incomplete submissions.",
+  "download_url": "https://github.com/lostwing2012-ux/quote-manager-updates/releases/download/v20261228-020646/Quote-Manager-Portable-20261228-020646.zip",
+  "sha256": "8a476abc2d7851432e9a424e52467c6508480c98333459f6ea3a97fd2c57f4c2",
+  "size": 68645958
 }
