@@ -1,8 +1,8 @@
 {
-  "version": "20261211-232350",
-  "published_at": "2026-12-11T15:30:31Z",
-  "release_notes": "Preserve bulk-order exclusions and denomination steps in market tables, restore missing quote entry, and clarify partial AI checks.",
-  "download_url": "https://github.com/lostwing2012-ux/quote-manager-updates/releases/download/v20261211-232350/Quote-Manager-Portable-20261211-232350.zip",
-  "sha256": "bed502adef10b4cb715f7625e00677dd4c700137bee757c7103a0e286c98f0cb",
-  "size": 68608571
+  "version": "20261227-211807",
+  "published_at": "2026-12-27T13:24:46Z",
+  "release_notes": "Add an independent supplier inbox with immediate parsing, isolated test messages and manual review before publication.",
+  "download_url": "https://github.com/lostwing2012-ux/quote-manager-updates/releases/download/v20261227-211807/Quote-Manager-Portable-20261227-211807.zip",
+  "sha256": "1809a0996a0ba5627d5a4f4c16009cec60dbe5c072a067aa217780436b47deed",
+  "size": 68635583
 }
