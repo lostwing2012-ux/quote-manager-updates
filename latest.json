@@ -1,8 +1,8 @@
 {
-  "version": "20261227-211807",
-  "published_at": "2026-12-27T13:24:46Z",
-  "release_notes": "Add an independent supplier inbox with immediate parsing, isolated test messages and manual review before publication.",
-  "download_url": "https://github.com/lostwing2012-ux/quote-manager-updates/releases/download/v20261227-211807/Quote-Manager-Portable-20261227-211807.zip",
-  "sha256": "1809a0996a0ba5627d5a4f4c16009cec60dbe5c072a067aa217780436b47deed",
-  "size": 68635583
+  "version": "20261227-220938",
+  "published_at": "2026-12-27T14:20:01Z",
+  "release_notes": "Handle supplier pauses by brand and market. Keep single-card prices available for manual review when only bulk orders are paused.",
+  "download_url": "https://github.com/lostwing2012-ux/quote-manager-updates/releases/download/v20261227-220938/Quote-Manager-Portable-20261227-220938.zip",
+  "sha256": "dd8fd65bcec8f95de3467ba9f48d9265b7643c4ae9ee6b4a939b78e3ade56d79",
+  "size": 68641357
 }
