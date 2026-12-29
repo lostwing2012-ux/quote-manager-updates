@@ -1,8 +1,8 @@
 {
-  "version": "20261228-020646",
-  "published_at": "2026-12-27T18:18:48Z",
-  "release_notes": "Review full price lists, individual changes and linked notices separately. Require confirmation before replacing a supplier price list and protect incomplete submissions.",
-  "download_url": "https://github.com/lostwing2012-ux/quote-manager-updates/releases/download/v20261228-020646/Quote-Manager-Portable-20261228-020646.zip",
-  "sha256": "8a476abc2d7851432e9a424e52467c6508480c98333459f6ea3a97fd2c57f4c2",
-  "size": 68645958
+  "version": "20261229-202343",
+  "published_at": "2026-12-29T12:38:54Z",
+  "release_notes": "Bilingual supplier rate sheets with original-line comparison, Excel export and clearer bulk suspension notes.",
+  "download_url": "https://github.com/lostwing2012-ux/quote-manager-updates/releases/download/v20261229-202343/Quote-Manager-Portable-20261229-202343.zip",
+  "sha256": "76fef256f51ac5ac7304dfec92213843f6c1dbd4dbaf84ac4d91cd787751390c",
+  "size": 68672386
 }
