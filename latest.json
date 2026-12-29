@@ -1,8 +1,8 @@
 {
-  "version": "20261229-202343",
-  "published_at": "2026-12-29T12:38:54Z",
-  "release_notes": "Bilingual supplier rate sheets with original-line comparison, Excel export and clearer bulk suspension notes.",
-  "download_url": "https://github.com/lostwing2012-ux/quote-manager-updates/releases/download/v20261229-202343/Quote-Manager-Portable-20261229-202343.zip",
-  "sha256": "76fef256f51ac5ac7304dfec92213843f6c1dbd4dbaf84ac4d91cd787751390c",
-  "size": 68672386
+  "version": "20261229-205225",
+  "published_at": "2026-12-29T13:13:53Z",
+  "release_notes": "Improve card format and processing filters, preserve denomination steps and supplier conditions, and reconcile repeated lines in bilingual quote sheets.",
+  "download_url": "https://github.com/lostwing2012-ux/quote-manager-updates/releases/download/v20261229-205225/Quote-Manager-Portable-20261229-205225.zip",
+  "sha256": "ae19f6a033a5fe2fdbc3212e445c3e4cf08aec8c7147d5cd0a751c0e22e60f0e",
+  "size": 68684859
 }
